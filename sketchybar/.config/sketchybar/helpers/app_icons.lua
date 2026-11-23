@@ -208,6 +208,7 @@ return {
     ["Thunderbird"] = ":thunderbird:",
     ["Firefox"] = ":firefox:",
     ["wezterm-gui"] = ":terminal:",
+    ["Rex"] = ":terminal:",
     ["Steam Helper"] = ":default:",
     ["Benji"] = ":bear:",
     ["Microsoft Outlook"] = ":microsoft_outlook:",

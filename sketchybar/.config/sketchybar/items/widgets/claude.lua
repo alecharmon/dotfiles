@@ -49,7 +49,7 @@ claude:subscribe({"routine", "forced", "system_woke"}, function(_)
 end)
 
 claude:subscribe("mouse.clicked", function(_)
-    sbar.exec("rm -f ~/.local/state/claude-code-waiting && open -a 'Ghostty'")
+    sbar.exec("rm -f ~/.local/state/claude-code-waiting && open -a 'Rex'")
     claude:set({ drawing = false })
 end)
 

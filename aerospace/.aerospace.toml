@@ -216,7 +216,7 @@ if.app-id = 'com.google.ChromeForTesting'
 run = 'move-node-to-workspace 7'
 
 [[on-window-detected]]
-if.app-id = 'com.mitchellh.ghostty'
+if.app-id = 'com.superlogical.rex'
 if.during-aerospace-startup = true
 run = 'move-node-to-workspace 1'
 
@@ -231,7 +231,7 @@ if.during-aerospace-startup = true
 run = 'move-node-to-workspace 2'
 
 [[on-window-detected]]
-if.app-id = 'company.thebrowser.Browser'
+if.app-id = 'com.ardia.browser'
 if.during-aerospace-startup = true
 run = 'move-node-to-workspace 3'
 
@@ -258,6 +258,13 @@ run = 'layout floating'
 # Messages: always floating
 [[on-window-detected]]
 if.app-id = 'com.apple.MobileSMS'
+run = 'layout floating'
+
+# Ivy / Ivy-DEV: float every window so AeroSpace doesn't tile the Web panel's page window
+# (a separate borderless window that must stay over expanded chat). Falls through to the next rule.
+[[on-window-detected]]
+if.app-name-regex-substring = '^Ivy'
+check-further-callbacks = true
 run = 'layout floating'
 
 # Ivy / Ivy-DEV: activates itself on launch; hand focus back if it grabbed it.
