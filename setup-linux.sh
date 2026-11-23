@@ -71,7 +71,7 @@ if [ ! -d "$ZSH_CUSTOM/plugins/zsh-fzf-history-search" ]; then
 fi
 
 # Link configs into $HOME (back up any real files that are in the way)
-echo "==> Linking zsh + tmux configs..."
+echo "==> Linking zsh, tmux + rex configs..."
 link() {
     local src="$1" dest="$2"
     if [ -e "$dest" ] && [ ! -L "$dest" ]; then
@@ -84,6 +84,8 @@ link() {
 link "$DOTFILES_DIR/zsh/.zshrc"     "$HOME/.zshrc"
 link "$DOTFILES_DIR/zsh/.zprofile"  "$HOME/.zprofile"
 link "$DOTFILES_DIR/tmux/.tmux.conf" "$HOME/.tmux.conf"
+mkdir -p "$HOME/.config/rex"
+link "$DOTFILES_DIR/rex/.config/rex/init.lua" "$HOME/.config/rex/init.lua"
 
 # Make zsh the login shell
 ZSH_BIN="$(command -v zsh)"
