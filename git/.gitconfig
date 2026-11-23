@@ -86,10 +86,10 @@
 	process = git-lfs filter-process
 	required = true
 [credential "https://github.com"]
-	helper =
+	helper = 
 	helper = !/opt/homebrew/bin/gh auth git-credential
 [credential "https://gist.github.com"]
-	helper =
+	helper = 
 	helper = !/opt/homebrew/bin/gh auth git-credential
 # Machine-local identity (name/email/signingkey) — not tracked in git.
 # See git/.gitconfig.local.example for the template.
