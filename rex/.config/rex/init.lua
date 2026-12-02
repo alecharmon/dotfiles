@@ -1,6 +1,11 @@
 -- Migrated from tmux, Herdr and Ghostty.
 -- Keys bound by both tmux and Herdr (ctrl+up, ctrl+down, ctrl+b>\, ctrl+b>-,
 -- ctrl+b>shift+h/j/k/l, ctrl+b>r) are left unbound until you decide.
+-- Splits use global cmd bindings instead of the ctrl+b prefix keys.
+
+-- Splits: cmd+\ side by side, cmd+- stacked
+rex.bind("cmd+\\", "pane.split", { direction = "right" })
+rex.bind("cmd+-", "pane.split", { direction = "down" })
 
 -- Prefix passthrough
 rex.bind("ctrl+b>ctrl+b", "pane.send_key", { key = "ctrl+b" })
