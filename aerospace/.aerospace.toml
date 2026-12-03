@@ -261,11 +261,12 @@ if.app-id = 'com.apple.MobileSMS'
 run = 'layout floating'
 
 # Ivy / Ivy-DEV: float every window so AeroSpace doesn't tile the Web panel's page window
-# (a separate borderless window that must stay over expanded chat). Falls through to the next rule.
+# (a separate borderless window that must stay over expanded chat), and keep Ivy on
+# workspace 2 by default. Falls through to the next rule.
 [[on-window-detected]]
 if.app-name-regex-substring = '^Ivy'
 check-further-callbacks = true
-run = 'layout floating'
+run = ['layout floating', 'move-node-to-workspace 2']
 
 # Ivy / Ivy-DEV: activates itself on launch; hand focus back if it grabbed it.
 # ponytail: also fires when you open an Ivy window on purpose; narrow if that bites.

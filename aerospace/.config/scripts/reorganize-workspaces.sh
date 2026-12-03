@@ -4,7 +4,7 @@ aerospace list-windows --all --format '%{app-bundle-id}|%{window-id}' | while IF
     case "$app_id" in
         com.superlogical.rex)
             aerospace move-node-to-workspace --window-id "$window_id" 1 ;;
-        com.microsoft.VSCode|dev.zed.Zed)
+        com.microsoft.VSCode|dev.zed.Zed|ai.flora.ivy*)
             aerospace move-node-to-workspace --window-id "$window_id" 2 ;;
         com.ardia.browser)
             aerospace move-node-to-workspace --window-id "$window_id" 3 ;;
