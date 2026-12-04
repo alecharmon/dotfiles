@@ -3,9 +3,15 @@
 -- ctrl+b>shift+h/j/k/l, ctrl+b>r) are left unbound until you decide.
 -- Splits use global cmd bindings instead of the ctrl+b prefix keys.
 
--- Splits: cmd+\ side by side, cmd+- stacked
+-- Let the focused terminal receive Cmd+Enter instead of opening a new tab.
+-- Bare unbind (no action filter) clears whatever the defaults bind there.
+rex.unbind("cmd+enter")
+
+-- Splits: cmd/ctrl+\ side by side, cmd/ctrl+- stacked
 rex.bind("cmd+\\", "pane.split", { direction = "right" })
 rex.bind("cmd+-", "pane.split", { direction = "down" })
+rex.bind("ctrl+\\", "pane.split", { direction = "right" })
+rex.bind("ctrl+-", "pane.split", { direction = "down" })
 
 -- Prefix passthrough
 rex.bind("ctrl+b>ctrl+b", "pane.send_key", { key = "ctrl+b" })
